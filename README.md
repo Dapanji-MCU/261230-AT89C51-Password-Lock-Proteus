@@ -1,5 +1,7 @@
 # 基于 AT89C51 的简易电子密码锁（Proteus 8.17 仿真）
 
+![效果图](preview.png)
+
 4 位数字密码 + 4×4 矩阵键盘 + 三色 LED 与蜂鸣器，支持密码校验与修改，Proteus 仿真验证通过。
 
 ## 1. 运行环境
@@ -63,11 +65,11 @@ IDLE → INPUT → CHECK → SUCCESS / FAIL → IDLE
 │   ├── main.c / STARTUP.A51              # 源码与启动代码
 │   ├── 电子密码锁.uvproj / .uvopt         # Keil C51 工程
 │   └── Objects/电子密码锁.hex            # 可直接载入仿真
-├── docs/                                 # 演示截图
 ├── LICENSE.md
 └── README.md
 ```
 
 - 局限：密码存于 RAM，掉电复位回 `1234`；仅做仿真，未做实物验证。
 - 许可：源码 MIT；文档与仿真工程禁止转售，详见 `LICENSE.md`。
-- 仓库：[GitHub](https://github.com/Dapanji-MCU/261230-AT89C51-Password-Lock-Proteus) ｜ [Gitee](https://gitee.com/dapanji-mcu/261230-at89-c51-password-lock-proteus)
+
+仓库：[GitHub](https://github.com/<用户名>/<仓库名>) ｜ [Gitee](https://gitee.com/<用户名>/<仓库名>)
