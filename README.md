@@ -71,5 +71,4 @@ IDLE → INPUT → CHECK → SUCCESS / FAIL → IDLE
 
 - 局限：密码存于 RAM，掉电复位回 `1234`；仅做仿真，未做实物验证。
 - 许可：源码 MIT；文档与仿真工程禁止转售，详见 `LICENSE.md`。
-
-仓库：[GitHub](https://github.com/<用户名>/<仓库名>) ｜ [Gitee](https://gitee.com/<用户名>/<仓库名>)
+- 仓库：[GitHub](https://github.com/Dapanji-MCU/261230-AT89C51-Password-Lock-Proteus) ｜ [Gitee](https://gitee.com/dapanji-mcu/261230-at89-c51-password-lock-proteus)
